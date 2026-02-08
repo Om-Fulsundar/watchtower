@@ -1,0 +1,39 @@
+{
+  "sensitive_paths": {
+    "critical": [
+      "/etc/passwd",
+      "/etc/shadow",
+      "/etc/group",
+      "/etc/gshadow",
+      "/etc/ssh",
+      "/home/*/.ssh",
+      "/home/*/.gnupg",
+      "/root",
+      "/boot",
+      "/usr/bin/sudo",
+      "/usr/bin/su"
+    ],
+    "high": [
+      "/var/log/auth.log",
+      "/var/log/secure",
+      "/var/log/syslog",
+      "/var/log/messages",
+      "/etc/sudoers",
+      "/etc/hosts",
+      "/etc/resolv.conf"
+    ],
+    "medium": [
+      "/home/*/.bashrc",
+      "/home/*/.profile",
+      "/home/*/.bash_history",
+      "/tmp",
+      "/var/tmp"
+    ]
+  },
+  "rules": {
+    "created": "alert",
+    "deleted": "alert",
+    "modified": "alert",
+    "moved": "alert"
+  }
+}
